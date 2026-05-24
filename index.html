@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Hygiene Report</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🔍 WEBSITE HYGIENE REPORT</h1>
+        <p class="subtitle">Check if a website is healthy and secure</p>
+        
+        <div class="input-area">
+            <input type="text" id="url-input" placeholder="https://example.com" class="url-input">
+            <button id="check-btn" class="check-btn">📋 CHECK WEBSITE</button>
+        </div>
+        
+        <div class="results" id="results">
+            <div class="result-card">
+                <div class="result-title">Enter a URL above</div>
+                <div class="result-detail">Try: https://google.com or https://example.com</div>
+            </div>
+        </div>
+        
+        <div class="status" id="status">⚪ Ready</div>
+        
+        <div class="note">
+            ℹ️ Uses a public CORS proxy. First request may take a few seconds.
+        </div>
+        <div class="app-footer"> This project was coded by <strong>Snethemba Shangase</strong> 🖤 | 
+    <a href="https://github.com/Vengefulcookie/hygiene-report" target="_blank">GitHub</a> | 
+    <a href="https://vcookie-website-hygiene-report.netlify.app" target="_blank">Hosted on Netlify</a>
+</div>
+    </div>
+    
+    <script src="report.js"></script>
+</body>
+</html>
