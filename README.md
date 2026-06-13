@@ -41,4 +41,3 @@ Find me on GitHub or LinkedIn
 
 Built with ☕ and security awareness
 
-text
