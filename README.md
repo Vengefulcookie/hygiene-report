@@ -34,10 +34,12 @@ git clone https://github.com/Vengefulcookie/website-hygiene-report.git
 cd website-hygiene-report
 npm install
 npm start
+```
 Note: The first request may take a few seconds due to the CORS proxy warming up.
 
-Contact
-Find me on GitHub or LinkedIn
+## Contact
+- GitHub: github.com/Vengefulcookie
+- LinkedIn: linkedin.com/in/snethemba-shangase-softw-mech-civil0101
 
 Built with ☕ and security awareness
 
